@@ -1,3 +1,7 @@
+#### [v1.1.1](https://github.com/mixpanel/mixpanel-unity/releases/tag/v1.1.1)
+_December 18th - 2017_
+* Bug fixes
+
 #### [v1.1.0](https://github.com/mixpanel/mixpanel-unity/releases/tag/v1.1.0)
 _October 6th - 2017_
 * Improvements
